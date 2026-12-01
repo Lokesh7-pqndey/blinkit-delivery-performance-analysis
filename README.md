@@ -1,166 +1,183 @@
-# Blinkit Delivery Delay Analysis  
-## Investigating Why 30% of Delayed Orders Did Not Immediately Impact Revenue
+# Blinkit Delivery Performance & Delay Impact Analysis
 
-![Dashboard Preview](dashboards/Dashboard_preview.gif)
+### Power BI Portfolio Project | Delivery Operations | Revenue & Customer Behavior
 
-This project demonstrates **hypothesis-driven analytics, semantic data modeling, and KPI-driven dashboard design using Power BI** to investigate operational risk hidden behind stable financial metrics.
-
----
-
-# Project Overview
-
-In quick commerce, **delivery speed is a core part of the value proposition**. Customers expect their orders to arrive within a promised time window, often within minutes.
-
-While exploring a Blinkit sales dataset, I noticed an interesting operational pattern:
-
-> **Nearly 30% of orders were delivered late.**
-
-However, financial metrics did not reflect the same level of concern:
-
-- Revenue remained stable  
-- Average Order Value (AOV) did not decline  
-- Customer revenue concentration was low  
-- Product revenue distribution was diversified  
-
-This raised a central analytical question:
-
-**If such a significant portion of orders are delayed, why isn't revenue falling?**
-
-This project investigates that contradiction by analyzing operational performance, revenue distribution, and customer purchasing behavior.
+**Author:** Lokesh Pandey
 
 ---
 
-# Key Analytical Questions
+## 📌 Executive Summary
 
-The analysis focused on answering the following questions:
+This project analyzes **Blinkit delivery performance, operational delays, revenue impact, and customer order behavior** using Power BI and DAX.
 
-1. If 30% of orders are delayed, why does revenue remain stable?
-2. Do delayed orders reduce transaction value?
-3. Are delays concentrated in specific product categories?
-4. Is revenue dependent on a small set of customers or products?
-5. Do operational metrics reveal risks not visible in financial metrics?
+The analysis investigates whether delivery delays are creating a measurable business impact on revenue and customer purchasing behavior.
 
----
+A key finding from the analysis is that approximately **30.6% of orders were delivered late**, while overall revenue and Average Order Value (AOV) remained relatively stable.
 
-# Key Insights
+This highlights an important business insight:
 
-### Delay frequency was significant
-Approximately **30.6% of orders were delivered late**, indicating persistent operational friction.
+> **Stable financial performance does not necessarily mean stable operational performance.**
 
-### Delays did not reduce transaction value
-Revenue from delayed orders was **roughly proportional to delayed order share**, meaning delayed orders were not generating smaller baskets.
-
-### Average Order Value remained stable
-AOV stayed consistent across:
-
-- On-time deliveries  
-- Slight delays  
-- Significant delays  
-
-This suggests customers tolerated delivery delays in the short term.
-
-### Delay exposure was systemic
-Delay rates were **similar across product categories**, indicating a structural fulfillment issue rather than a category-specific problem.
-
-### Financial metrics can hide operational risk
-Revenue, AOV, and product distribution appeared healthy. However, nearly **one-third of revenue depended on delayed orders**, revealing operational exposure not immediately visible in financial KPIs.
+The project uses a structured **star schema data model**, reusable DAX measures, and an interactive Power BI dashboard to analyze operational performance from multiple business perspectives.
 
 ---
 
-# Dashboard Pages
+## 🎯 Business Problem
 
-The Power BI report is organized into four analytical views:
+In quick-commerce businesses, delivery speed is a critical part of the customer experience.
 
-1. **Business Baseline** – Overall revenue health and performance metrics  
-2. **Revenue Structure** – Customer and product concentration analysis  
-3. **Operational Performance** – Delivery delays and operational reliability  
-4. **Impact Analysis** – Testing whether delays impact revenue and order value  
+A high percentage of delayed orders can potentially affect:
 
----
+- Customer satisfaction
+- Repeat purchases
+- Order value
+- Revenue
+- Operational efficiency
+- Product and category performance
 
-# Dashboards
+However, financial KPIs alone may not immediately reveal these operational risks.
 
-## Business Baseline
-![Business Baseline](dashboards/dashboard_business_baseline.png)
+The objective of this analysis is to understand:
 
-Shows high-level business health indicators including revenue trends, order volume, and AOV stability.
-
----
-
-## Revenue Structure
-![Revenue Structure](dashboards/dashboard_revenue_structure.png)
-
-Analyzes revenue concentration across customers, products, and categories to determine whether revenue depends heavily on a small subset of buyers or items.
+**If a significant percentage of orders are delayed, why does revenue remain relatively stable?**
 
 ---
 
-## Operational Performance
-![Operational Performance](dashboards/dashboard_operational_performance.png)
+## 🎯 Project Objectives
 
-Examines delivery performance including delay trends, order status distribution, and store-level delay exposure.
+The analysis focuses on five key objectives:
 
----
-
-## Impact Analysis
-![Impact Analysis](dashboards/dashboard_impact_analysis.png)
-
-Tests whether delivery delays affect financial performance by comparing revenue and Average Order Value across delay buckets.
+1. Measure overall delivery performance.
+2. Identify the proportion of delayed orders.
+3. Compare revenue and AOV between delayed and on-time orders.
+4. Identify whether delays are concentrated in specific product categories.
+5. Understand whether operational risks are visible through financial KPIs.
 
 ---
 
-# Data Model
+## ❓ Key Business Questions
 
-![Semantic Model](semantic-model/star_schema_model.png)
+### Delivery Performance
 
-The dataset was modeled using a **star schema semantic model** to ensure consistent metric definitions across dashboards.
+- What percentage of orders are delivered late?
+- How significant is the delivery delay problem?
+- Are delays concentrated in particular areas of the business?
+
+### Revenue Impact
+
+- Do delayed orders contribute significantly to total revenue?
+- Does delivery delay affect Average Order Value?
+- Is revenue performance hiding operational problems?
+
+### Product Performance
+
+- Are some product categories more affected by delays?
+- Is revenue concentrated in a small number of products?
+
+### Customer Behavior
+
+- How is revenue distributed across customers?
+- Is the business highly dependent on a small customer segment?
+
+---
+
+## 📊 Key Findings
+
+### 1. Approximately 30.6% of Orders Were Delayed
+
+The analysis identified that approximately **30.6% of orders were delivered late**.
+
+This represents a significant operational risk because nearly one-third of orders experienced a delivery delay.
+
+---
+
+### 2. Delayed Orders Still Generated Significant Revenue
+
+Revenue generated from delayed orders was approximately proportional to their share of total orders.
+
+This indicates that delivery delays were not limited to low-value transactions.
+
+Therefore, operational delays can affect a meaningful portion of business revenue even when overall revenue remains stable.
+
+---
+
+### 3. Average Order Value Remained Relatively Stable
+
+The analysis compared AOV across different delivery performance groups.
+
+The results showed that delivery delays did not create a major visible difference in Average Order Value.
+
+This suggests that:
+
+**Delivery delay ≠ immediate decline in transaction value.**
+
+However, this does not eliminate the possibility of longer-term customer experience or retention risks.
+
+---
+
+### 4. Delays Were Not Strongly Concentrated in One Product Category
+
+Delivery delay rates were relatively similar across product categories.
+
+This suggests that the problem may be related to a broader **fulfillment or operational process** rather than being isolated to a specific product category.
+
+---
+
+### 5. Financial KPIs Can Hide Operational Risk
+
+One of the most important insights from this project is that strong or stable revenue does not automatically indicate healthy operations.
+
+A business can maintain:
+
+- Stable revenue
+- Stable AOV
+- Diversified product revenue
+
+while simultaneously experiencing a significant number of delayed orders.
+
+Therefore, operational KPIs should be monitored alongside financial KPIs.
+
+---
+
+# 🧩 Data Model
+
+The project uses a **Star Schema** approach in Power BI.
 
 ### Fact Table
 
-- `FactOrderItems` – transaction grain at order-item level
+**FactOrderItems**
+
+Contains order-item level transactional information used for revenue and order analysis.
 
 ### Dimension Tables
 
-- `DimDate`
-- `DimCustomer`
-- `DimProduct`
+- **DimDate**
+- **DimCustomer**
+- **DimProduct**
 
-A centralized **KPI measures layer** was created to ensure that all dashboards reference consistent metric definitions.
-
-All key metrics (revenue, AOV, delay percentages, concentration metrics) were implemented as reusable **DAX measures**, avoiding visual-level calculations and ensuring analytical consistency.
+The model separates transactional data from descriptive dimensions, making the analytical model easier to maintain and allowing reusable KPI calculations.
 
 ---
 
-# Example KPI Measures (DAX)
+## 📐 KPI Framework
 
-To ensure consistency across dashboards, all business metrics were implemented as reusable **DAX measures** in the semantic model rather than calculated directly within visuals.
+The dashboard uses reusable DAX measures to calculate key business metrics.
 
-Below are examples of the key measures used in the analysis.
-
----
-
-## Total Revenue
+### Total Revenue
 
 ```DAX
 Total Revenue =
 SUM(FactOrderItems[line_revenue])
 ```
 
-Calculates total revenue generated across all order items.
-
----
-
-## Total Orders
+### Total Orders
 
 ```DAX
 Total Orders =
 DISTINCTCOUNT(FactOrderItems[order_id])
 ```
 
-Counts the number of unique orders placed.
-
----
-
-## Average Order Value (AOV)
+### Average Order Value
 
 ```DAX
 Average Order Value =
@@ -170,11 +187,7 @@ DIVIDE(
 )
 ```
 
-Measures the average revenue generated per order.
-
----
-
-## Orders Delayed
+### Orders Delayed
 
 ```DAX
 Orders Delayed =
@@ -184,11 +197,7 @@ CALCULATE(
 )
 ```
 
-Counts the number of orders delivered late.
-
----
-
-## Percentage of Orders Delayed
+### Percentage of Orders Delayed
 
 ```DAX
 % Orders Delayed =
@@ -198,11 +207,7 @@ DIVIDE(
 )
 ```
 
-Calculates the proportion of orders that were delivered late.
-
----
-
-## Revenue from Delayed Orders
+### Revenue from Delayed Orders
 
 ```DAX
 Revenue (Delayed Orders) =
@@ -212,11 +217,7 @@ CALCULATE(
 )
 ```
 
-Measures revenue generated from delayed orders.
-
----
-
-## Percentage Revenue from Delayed Orders
+### Percentage Revenue from Delayed Orders
 
 ```DAX
 % Revenue from Delayed Orders =
@@ -226,33 +227,22 @@ DIVIDE(
 )
 ```
 
-Shows how much of total revenue comes from delayed orders.
-
----
-
-## Top 10 Products Revenue
+### Revenue from Top 10 Products
 
 ```DAX
-Revenue Top 10 Products :=
-VAR Top10Products =
+Revenue Top 10 Products =
+CALCULATE(
+    [Total Revenue],
     TOPN(
         10,
-        ALL(DimProduct[product_name]),
+        VALUES(DimProduct[product_name]),
         [Total Revenue],
         DESC
     )
-RETURN
-    CALCULATE(
-        [Total Revenue],
-        KEEPFILTERS(Top10Products)
-    )
+)
 ```
 
-Calculates revenue contribution from the top 10 products.
-
----
-
-## Percentage Revenue from Top 10 Products
+### Percentage Revenue from Top 10 Products
 
 ```DAX
 % Revenue Top 10 Products =
@@ -262,58 +252,268 @@ DIVIDE(
 )
 ```
 
-Measures revenue concentration among the top products.
+---
+
+# 📊 Dashboard Structure
+
+The Power BI dashboard is divided into four analytical views.
+
+## 1. Business Baseline
+
+Provides an overall view of business performance including:
+
+- Revenue
+- Orders
+- Average Order Value
+- Delivery performance
+- Overall business KPIs
 
 ---
 
-# Tools Used
+## 2. Revenue Structure
 
-- Power BI  
-- DAX  
-- Star schema data modeling  
-- Analytical investigation and hypothesis testing  
+Analyzes how revenue is distributed across:
 
----
+- Products
+- Categories
+- Customers
+- Order segments
 
-# Dataset
-
-This analysis uses the **Blinkit Sales Dataset** available on Kaggle.
-
-The dataset contains:
-
-- order-level transaction data  
-- product information  
-- customer attributes  
-- delivery timestamps  
-- order quantities and revenue  
-
-Dataset source:  
-https://www.kaggle.com/datasets/akxiit/blinkit-sales-dataset
+The objective is to identify revenue concentration and understand the overall revenue structure.
 
 ---
 
-# Medium Article
+## 3. Operational Performance
 
-The full analytical narrative and investigation are documented in the Medium article:
+Focuses on delivery-related KPIs including:
 
-**30% of Orders Are Delayed. Why Isn't Revenue Falling?**
+- On-time orders
+- Delayed orders
+- Delay buckets
+- Delivery performance
+- Category-level delivery performance
 
-https://medium.com/@poojanair5919/30-of-orders-are-delayed-why-isnt-revenue-falling-b2c29bbebcda
-
----
-
-# Explore the Project
-
-If you want to explore the project in more detail:
-
-- Read the full analytical investigation on Medium  
-- Open the Power BI report file located in the `pbix` folder to explore the dashboards and semantic model  
-- Review the semantic model diagram in the `semantic-model` folder to understand how the star schema was designed  
+This page helps identify operational risks that may not be visible from financial KPIs alone.
 
 ---
 
-# Project Objective
+## 4. Impact Analysis
 
-The goal of this project was to demonstrate how analytical investigation can reveal operational risks that may not yet appear in financial metrics.
+Connects operational performance with business outcomes.
 
-By combining semantic data modeling, KPI-driven dashboards, and structured hypothesis testing, the analysis highlights how BI tools can surface early warning signals in operational data.
+The analysis focuses on:
+
+- Delayed-order revenue
+- AOV comparison
+- Revenue contribution
+- Product performance
+- Customer behavior
+
+This allows business users to understand whether delivery delays are translating into measurable financial impact.
+
+---
+
+# 🖼️ Dashboard Preview
+
+![Dashboard Preview](dashboards/Dashboard_preview.gif)
+
+### Dashboard Pages
+
+#### Business Baseline
+
+![Business Baseline](dashboards/dashboard_business_baseline.png)
+
+#### Revenue Structure
+
+![Revenue Structure](dashboards/dashboard_revenue_structure.png)
+
+#### Operational Performance
+
+![Operational Performance](dashboards/dashboard_operational_performance.png)
+
+#### Impact Analysis
+
+![Impact Analysis](dashboards/dashboard_impact_analysis.png)
+
+---
+
+# 🛠️ Tools & Technologies
+
+- **Power BI**
+- **DAX**
+- **Star Schema Data Modeling**
+- **Data Visualization**
+- **Business Intelligence**
+- **Operational Analytics**
+- **Hypothesis-Driven Analysis**
+
+---
+
+# 📂 Dataset
+
+The analysis uses the **Blinkit Sales Dataset**, a publicly available dataset from Kaggle.
+
+The dataset contains information related to:
+
+- Orders
+- Products
+- Customers
+- Delivery performance
+- Quantities
+- Revenue
+- Transaction-level information
+
+### Dataset Source
+
+[Kaggle — Blinkit Sales Dataset](https://www.kaggle.com/datasets/akxiit/blinkit-sales-dataset)
+
+**Note:** This is a portfolio analysis project using publicly available/sample data. It is not based on proprietary Blinkit company data.
+
+---
+
+# 📁 Project Structure
+
+```text
+blinkit-delivery-performance-analysis/
+│
+├── assets/
+│   ├── Category_Icons.xlsx
+│   └── Rating_Icon.xlsx
+│
+├── dashboards/
+│   ├── Dashboard_preview.gif
+│   ├── dashboard_business_baseline.png
+│   ├── dashboard_revenue_structure.png
+│   ├── dashboard_operational_performance.png
+│   └── dashboard_impact_analysis.png
+│
+├── data/
+│   ├── blinkit_customer_feedback.csv
+│   ├── blinkit_customers.csv
+│   ├── blinkit_delivery_performance.csv
+│   ├── blinkit_inventory.csv
+│   ├── blinkit_inventoryNew.csv
+│   ├── blinkit_marketing_performance.csv
+│   ├── blinkit_order_items.csv
+│   ├── blinkit_orders.csv
+│   └── blinkit_products.csv
+│
+├── pbix/
+│   └── Blinkit_Ecommerce_Semantic_Model.pbix
+│
+├── semantic-model/
+│   └── star_schema_model.png
+│
+└── README.md
+```
+
+---
+
+# 🔍 Analytical Approach
+
+The project follows a structured analytical workflow:
+
+### Step 1 — Business Understanding
+
+Defined the primary business problem around delivery delays and their potential impact on revenue.
+
+### Step 2 — Data Preparation
+
+Reviewed and structured order, customer, product, and delivery-related data for analysis.
+
+### Step 3 — Data Modeling
+
+Built a **star schema** consisting of fact and dimension tables.
+
+### Step 4 — KPI Development
+
+Created reusable DAX measures for revenue, orders, AOV, delayed orders, and revenue contribution.
+
+### Step 5 — Dashboard Development
+
+Created multiple Power BI views to analyze:
+
+- Business performance
+- Revenue structure
+- Operational performance
+- Delay impact
+
+### Step 6 — Business Interpretation
+
+Connected operational metrics with financial and customer-level indicators to identify hidden business risks.
+
+---
+
+# 💡 Business Recommendations
+
+Based on the analysis, businesses should consider:
+
+### 1. Monitor Delivery KPIs Alongside Revenue
+
+Revenue should not be the only indicator of business health.
+
+Delivery delay rate, on-time delivery percentage, and delay severity should be monitored regularly.
+
+### 2. Investigate Structural Fulfillment Issues
+
+Since delays appear across product categories, the issue may require investigation at the fulfillment or operational-process level.
+
+### 3. Create Delay-Based Segmentation
+
+Orders can be segmented into:
+
+- On Time / Early
+- Slight Delay
+- Significant Delay
+
+This allows operations teams to prioritize high-impact delays.
+
+### 4. Track Operational Risk Before Financial Impact Appears
+
+Operational problems may appear before they become visible in revenue or AOV.
+
+Therefore, delivery performance should be included in regular business reviews.
+
+---
+
+# 🚀 How to Explore This Project
+
+1. Clone or download this repository.
+2. Open the `.pbix` file using Power BI Desktop.
+3. Review the data model and relationships.
+4. Explore the DAX measures.
+5. Navigate through the four dashboard pages.
+6. Review the analytical insights and business recommendations.
+
+---
+
+# 🎯 Skills Demonstrated
+
+This project demonstrates practical experience in:
+
+- **Power BI Dashboard Development**
+- **DAX Measures**
+- **Data Modeling**
+- **Star Schema Design**
+- **KPI Development**
+- **Operational Analytics**
+- **Revenue Analysis**
+- **Customer Behavior Analysis**
+- **Business Problem Solving**
+- **Data Storytelling**
+
+---
+
+# 👤 Author
+
+## Lokesh Pandey
+
+Aspiring **Data Analyst / Data Scientist** with experience in retail and pharma operations and a strong interest in data-driven decision making.
+
+### Core Skills
+
+**Python | SQL | Power BI | Excel | Machine Learning | GenAI | Data Analytics**
+
+---
+
+⭐ If you find this project useful, feel free to explore the dashboard, data model, and analytical approach.
